@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💖 Para Mi Amor Merly 💖</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <meta name="theme-color" content="#ff6b9d">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💖</text></svg>">
+</head>
+<body>
+    <!-- Fondo de partículas -->
+    <div id="particlesContainer" class="particles-container"></div>
+    
+    <!-- Sistema de notificaciones -->
+    <div id="notificationContainer" class="notification-container"></div>
+    
+    <div class="container">
+        <h1 class="main-title">Para Niña Pechocha ❤️</h1>
+        <div id="randomMessage" class="random-message"></div>
+        <button id="heartButton" class="heart-button">
+            <span class="heart-shape">❤️</span>
+            <span class="button-text">fernanda te amo</span>
+            <div class="button-glow"></div>
+        </button>
+        
+        <!-- Reproductor de música visible -->
+        <div class="music-player">
+            <button id="playButton" class="play-button">
+                <span class="play-icon">▶️</span>
+                <span class="play-text">Se la dedico</span>
+            </button>
+            <audio id="audioPlayer" preload="auto" loop style="display: none;">
+                <source src="music.mp3" type="audio/mpeg">
+                <source src="music.ogg" type="audio/ogg">
+                <source src="music.wav" type="audio/wav">
+                Tu navegador no soporta el elemento de audio.
+            </audio>
+        </div>
+        
+        <div id="heartsContainer" class="hearts-container"></div>
+
+        <!-- Modal para la carta romántica -->
+        <div id="letterModal" class="letter-modal">
+            <div class="letter-container">
+                <div class="letter-header">
+                    <h2>💌 Para mi amor Merly 💌</h2>
+                    <button id="closeLetter" class="close-button">×</button>
+                </div>
+                <div class="letter-content">
+                    <div class="letter-text">
+                        <p>Mi querida Merly,</p>
+                        
+                        <p>Cada día que pasa me doy cuenta de lo afortunado que soy de tenerte en mi vida. Eres la luz que ilumina mis días más oscuros y la razón por la que sonrío cada mañana.</p>
+                        
+                        <p>Tu sonrisa es como el amanecer más hermoso, tu risa es la melodía más dulce que mis oídos pueden escuchar. Cuando estoy contigo, el tiempo se detiene y el mundo se vuelve perfecto.</p>
+                        
+                        <p>Quiero que sepas que mi amor por ti crece cada día más fuerte. Eres mi compañera, mi mejor amiga, mi alma gemela. Contigo he encontrado un amor verdadero y puro que nunca pensé que existiera.</p>
+                        
+                        <p>Prometo amarte en los días buenos y en los difíciles, en la alegría y en la tristeza, porque mi corazón te pertenece completamente.</p>
+                        
+                        <p>Gracias por ser la mujer maravillosa que eres, por amarme tal como soy y por hacer de cada día un dia especial.</p>
+                        
+                        <p class="signature">Con todo mi amor infinito,<br>
+                        <span class="heart-signature">💖 Tu niño pechocho 💖</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
